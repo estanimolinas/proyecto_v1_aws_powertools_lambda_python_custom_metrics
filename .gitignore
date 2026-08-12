@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.env
+log_examplev1
+CLAUDE.md
+powertools-curado-metrics-logger-tracer.txt
